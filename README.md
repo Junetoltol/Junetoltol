@@ -13,15 +13,21 @@ I am interested in a practical systems question: **how can AI models run efficie
 
 ## Current projects
 
-### LG Aimers Hackathon — In progress
+### Secure Dynamic Edge AI — Paper in progress
 
-I am currently working on an LG Aimers hackathon project. The repository will be published once the implementation and results are ready to share.
+This team project explores multi-sensor verification and quantization robustness on Raspberry Pi or Jetson. We are currently writing the paper. The repository will remain private during development.
 
-### Secure Dynamic Edge AI — Planned for Fall 2026
+## Completed projects and experiments
 
-This team project will explore multi-sensor verification and quantization robustness on Raspberry Pi or Jetson. The repository will remain private during development. Now we are searching references and studying.
+### LG Aimers Hackathon — Completed
 
-## Completed experiments
+Advanced to the finals (본선) of the LG Aimers hackathon, recorded a score in the mid-1000s, and received a certificate of completion.
+
+### Voice-ordering cafe kiosk — Completed (Award)
+
+Software Engineering capstone (Team 7): an offline voice-ordering kiosk built for a real, operating cafe (비틀쥬스 외대용인점). Customers order by speaking, and the system runs without an internet connection. The project received an Encouragement Award at the G-Anchor Capstone competition (Dec 2026).
+
+📌 [Cafe voice kiosk repository](https://github.com/Junetoltol/cafe-voice-kiosk)
 
 ### LLM inference on Jetson Orin Nano — Completed
 
@@ -46,6 +52,7 @@ Built and evaluated an offline Korean meeting-transcription pipeline combining s
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [Cafe Voice Kiosk](https://github.com/Junetoltol/cafe-voice-kiosk) | Award-winning team capstone: offline voice-ordering kiosk for a real cafe, built through a full software-engineering process | Python, Flask, SQLite |
 | [Edge AI on Jetson](https://github.com/Junetoltol/edge-ai-jetson-mini-project) | Completed Jetson Orin Nano inference experiments with end-to-end and kernel-level profiling | Jetson, `llama.cpp`, Nsight Systems / Compute |
 | [Offline Meeting Transcription](https://github.com/Junetoltol/jetson-meeting-transcription-poc) | Completed edge pipeline for Korean speech recognition, local LLM correction, and speech synthesis | Jetson, Whisper, local LLM, TTS |
 | [IoT Systems coursework](https://github.com/Junetoltol/Assignments/tree/main/IotSystem-main) | Raspberry Pi sensing and control with PIR, DHT11, ultrasonic, gas, light, soil-moisture, motors, and simple vision exercises | C, Python, Raspberry Pi, OpenCV |
